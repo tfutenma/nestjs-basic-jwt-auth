@@ -1,0 +1,25 @@
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "Admin",
+  "email": "jadmin@user.com",
+  "password": "password123",
+  "role": "ADMIN"
+}
+
+###
+GET http://localhost:3000/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiQWRtaW4iLCJlbWFpbCI6ImphZG1pbkB1c2VyLmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1NDkyNTQ5OSwiZXhwIjoxNzU0OTMyNjk5fQ.pSir535-958poGSIYAWLcUqg_PrSHPYZxtfo0wDzMA8
+###
+GET http://localhost:3000/users/cme77q7tb0000nnh8tnp7l1gy
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiQWRtaW4iLCJlbWFpbCI6ImphZG1pbkB1c2VyLmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1NDkyNDI1MSwiZXhwIjoxNzU0OTMxNDUxfQ.8JeJ1i-INmfXOw_PEaVDu-K84wQomjgSo7_t7qCb3Jw
+
+###
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+  "email": "jadmin@user.com",
+  "password": "password123"
+}

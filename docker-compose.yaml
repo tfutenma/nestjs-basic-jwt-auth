@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:latest
+    environment:
+      POSTGRES_USER: breath
+      POSTGRES_PASSWORD: breath
+      POSTGRES_DB: breath_db
+    ports:
+      - "5432:5432"
